@@ -3,6 +3,31 @@
   "name": "Can you build an apk?",
   "createdAt": "2026-12-12T09:53:36.808Z",
   "filename": "625bda3b-e2e1-444d-ab8f-14ddfd200729.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "65be472e-ee1d-44bc-8290-87ea1da57e76",
+      "role": "user",
+      "content": "can you speak Indonesian",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-12T09:54:21.729Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "4b1bf52d-e5e4-499d-84a5-aebb3d045cb2",
+      "role": "agent",
+      "content": "Ya, saya bisa berbicara bahasa Indonesia! Ada yang bisa saya bantu hari ini?",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "65be472e-ee1d-44bc-8290-87ea1da57e76",
+      "created_at": "2026-12-12T09:54:29.772Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
